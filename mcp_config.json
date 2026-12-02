@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "mcp": {
+      "serverUrl": "https://mcp.render.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RENDER_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "RENDER_API_KEY",
+          "title": "Render API Key",
+          "description": "Personal Render API key from Render Dashboard (Account Settings -> API Keys). Used to access workspaces, services, deploys, logs, metrics, and databases.",
+          "link": "https://dashboard.render.com/u/settings#api-keys"
+        }
+      ]
+    },
+    "projects": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/render-projects-mcp.mjs"
+      ],
+      "env": {
+        "RENDER_API_KEY": "${RENDER_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "RENDER_API_KEY",
+          "title": "Render API Key",
+          "description": "Personal Render API key from Render Dashboard (Account Settings -> API Keys). Used to access accounts/owners, projects, environments, env groups, and blueprints via the Render REST API.",
+          "link": "https://dashboard.render.com/u/settings#api-keys"
+        }
+      ]
+    }
+  }
+}

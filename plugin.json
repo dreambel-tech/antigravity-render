@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "render",
+  "displayName": "Render",
+  "version": "1.0.0",
+  "description": "Community plugin for Render.com: inspect accounts, workspaces, projects, environments, services, deploys, logs, metrics, blueprints, and databases.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my Render workspaces, projects, and services",
+    "Check recent deployments and error logs for my Render services",
+    "Inspect environments, blueprints, and metrics for a Render project"
+  ],
+  "author": {
+    "name": "GuenoleK (Dreambel Tech)",
+    "url": "https://github.com/dreambel-tech"
+  },
+  "homepage": "https://github.com/dreambel-tech/antigravity-render",
+  "repository": "https://github.com/dreambel-tech/antigravity-render",
+  "license": "MIT",
+  "keywords": [
+    "render",
+    "cloud",
+    "projects",
+    "deployments",
+    "hosting",
+    "devops"
+  ]
+}
