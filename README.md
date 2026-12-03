@@ -13,14 +13,16 @@ agy plugin install https://github.com/dreambel-tech/antigravity-render
 After installation:
 
 1. Generate a Render API key at **Render Dashboard → Account Settings → API Keys** (`https://dashboard.render.com/u/settings#api-keys`).
-2. In Antigravity, open **Customizations → Installed → Render**, toggle the plugin on, and paste your `RENDER_API_KEY` when prompted.
+2. In Antigravity, open **Customizations → Installed → Render (Community)** *(restart Antigravity App if the newly installed plugin does not appear immediately)*, toggle the plugin on, and paste your `RENDER_API_KEY` when prompted.
+
+> Uses the `render-community` plugin ID so it will never collide with any future official Render plugin.
 
 ## What's Included
 
 | Component | Description |
 | --- | --- |
-| **MCP Server (`render_mcp`)** | Connects to Render's official hosted Streamable HTTP MCP server (`https://mcp.render.com/mcp`) for workspaces, services, deploys, events, logs, metrics, cron jobs, environment variables, Render Postgres (read-only SQL), and Key Value (Redis). |
-| **MCP Server (`render_projects`)** | Zero-dependency local Node.js stdio MCP server (`scripts/render-projects-mcp.mjs`) wrapping Render REST API v1 for endpoints not yet exposed by the hosted MCP server: accounts/owners (`list_owners`, `get_owner`), **projects** (`list_projects`, `get_project`, `create_project`, `update_project`), **environments** (`list_environments`, `get_environment`, `list_services_by_environment`), shared environment groups (`list_env_groups`, redacted by default), and blueprints (`list_blueprints`, `get_blueprint`). |
+| **MCP Server (`render-community_mcp`)** | Connects to Render's official hosted Streamable HTTP MCP server (`https://mcp.render.com/mcp`) for workspaces, services, deploys, events, logs, metrics, cron jobs, environment variables, Render Postgres (read-only SQL), and Key Value (Redis). |
+| **MCP Server (`render-community_projects`)** | Zero-dependency local Node.js stdio MCP server (`scripts/render-projects-mcp.mjs`) wrapping Render REST API v1 for endpoints not yet exposed by the hosted MCP server: accounts/owners (`list_owners`, `get_owner`), **projects** (`list_projects`, `get_project`, `create_project`, `update_project`), **environments** (`list_environments`, `get_environment`, `list_services_by_environment`), shared environment groups (`list_env_groups`, redacted by default), and blueprints (`list_blueprints`, `get_blueprint`). |
 | **Skill (`/render`)** | Guides account/project inventory, deployment & incident triage, log/metric checks, and blueprint inspection. |
 | **Rules (`rules/AGENTS.md`)** | Requires explicit confirmation before mutating infrastructure and prevents printing secrets or API keys. |
 

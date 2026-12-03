@@ -21,7 +21,7 @@ const ID_PATTERN = /^[a-zA-Z0-9_-]{3,128}$/;
 
 const SERVER_INFO = {
   name: 'render-projects',
-  version: '1.0.0',
+  version: '1.0.1',
 };
 const PROTOCOL_VERSION = '2024-11-05';
 
@@ -332,7 +332,7 @@ function getApiKey() {
   const key = process.env.RENDER_API_KEY?.trim();
   if (!key || key === '${RENDER_API_KEY}') {
     throw new Error(
-      'RENDER_API_KEY is not configured. Open Customizations > Installed > Render and provide your Render API key from https://dashboard.render.com/u/settings#api-keys.'
+      'RENDER_API_KEY is not configured. Open Customizations > Installed > Render (Community) and provide your Render API key from https://dashboard.render.com/u/settings#api-keys.'
     );
   }
   return key;

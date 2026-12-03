@@ -13,7 +13,7 @@ This plugin connects strictly to official Render.com HTTPS endpoints:
 
 - No API keys, tokens, or secrets are stored in this repository.
 - Your `RENDER_API_KEY` is collected and injected at runtime by Antigravity's plugin `variables` mechanism.
-- In `render_projects`, `list_env_groups` redacts both environment variable values and secret file contents by default unless `includeValues: true` is explicitly requested.
+- In `render-community_projects`, `list_env_groups` redacts both environment variable values and secret file contents by default unless `includeValues: true` is explicitly requested.
 - `rules/AGENTS.md` instructs the agent to never print raw API keys, passwords, or secret values and to ask for confirmation before any mutating Render operation.
 - **Least-privilege tip**: Restrict your Render API key to the specific workspace(s) you want Antigravity to access, and revoke/rotate it immediately in Render Dashboard if compromised.
 
