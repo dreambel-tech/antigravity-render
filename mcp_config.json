@@ -8,8 +8,8 @@
       "variables": [
         {
           "name": "RENDER_API_KEY",
-          "title": "Render API Key",
-          "description": "Personal Render API key from Render Dashboard (Account Settings -> API Keys). Used to access workspaces, services, deploys, logs, metrics, and databases.",
+          "title": "Render API Key (1/2 — Services, Deploys, Logs & DB)",
+          "description": "Paste your Render API key from Account Settings -> API Keys. Antigravity prompts once per bundled MCP server — paste the same key in both prompts.",
           "link": "https://dashboard.render.com/u/settings#api-keys"
         }
       ]
@@ -25,8 +25,8 @@
       "variables": [
         {
           "name": "RENDER_API_KEY",
-          "title": "Render API Key",
-          "description": "Personal Render API key from Render Dashboard (Account Settings -> API Keys). Used to access accounts/owners, projects, environments, env groups, and blueprints via the Render REST API.",
+          "title": "Render API Key (2/2 — Projects & Environments)",
+          "description": "Paste the same Render API key from Account Settings -> API Keys to enable accounts/owners, projects, environments, env groups, and blueprints.",
           "link": "https://dashboard.render.com/u/settings#api-keys"
         }
       ]

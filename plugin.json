@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "render-community",
   "displayName": "Render (Community)",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Community plugin for Render.com: inspect accounts, workspaces, projects, environments, services, deploys, logs, metrics, blueprints, and databases.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

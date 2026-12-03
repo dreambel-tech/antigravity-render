@@ -14,6 +14,7 @@ After installation:
 
 1. Generate a Render API key at **Render Dashboard → Account Settings → API Keys** (`https://dashboard.render.com/u/settings#api-keys`).
 2. In Antigravity, open **Customizations → Installed → Render (Community)** *(restart Antigravity App if the newly installed plugin does not appear immediately)*, toggle the plugin on, and paste your `RENDER_API_KEY` when prompted.
+   - **Note**: Because this plugin bundles two MCP servers (`render-community_mcp` for services/deploys/logs/DB and `render-community_projects` for projects/environments), Antigravity will prompt for `RENDER_API_KEY` **twice** (`1/2` and `2/2`) — simply paste the same API key into both prompts.
 
 > Uses the `render-community` plugin ID so it will never collide with any future official Render plugin.
 
